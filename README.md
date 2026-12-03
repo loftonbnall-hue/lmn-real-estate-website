@@ -10,4 +10,3 @@ Static website source for LMN Real Estate. Open `index.html` locally to preview 
 - Complete the brokerage, licensing, privacy, and terms information.
 
 The calculators provide estimates only. The website does not include a database or a backend. Lead delivery, SMS alerts, and persistent records require a separate service.
-
